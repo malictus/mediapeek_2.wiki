@@ -1,5 +1,6 @@
 TODOS:
 
+* JPG - EXIF GPS NOT CURRENTLY BEING READ RIGHT
 * JPG - fix EXIF display; make it parse EXIF GPS metadata right; make it not say page 1, page 2, etc for each IFD
 * consolidate and fix TIFF file reading across all versions
 * more JPG stuff incl comments
