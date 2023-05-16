@@ -1,8 +1,5 @@
 TODOS:
 
-* Add show/get value of GPS tag 7 (time stamp of three rationals)
-* For GPS show coordinates and date/time info next to map
-* For GPS, potentially have more than one of them for EXIF/XMP? Or at least preference one?
 * For JPG, fill out more kinds of data incl comment
 * Finish code review of WAV PNG 
 * Large test of ALL file types and remove extraneous ones
